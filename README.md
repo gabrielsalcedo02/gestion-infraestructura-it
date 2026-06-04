@@ -1,11 +1,11 @@
 # Gestión de Infraestructura IT y Análisis de Riesgos Tecnológicos
 
-## 📋 Descripción del Proyecto
+##  Descripción del Proyecto
 Este repositorio contiene la documentación técnica desarrollada para la gestión proactiva de infraestructura tecnológica en entornos empresariales. El enfoque principal es la identificación de riesgos, la mitigación de incidencias de hardware y software, y la estandarización de procesos de soporte para el cliente interno.
 
 ---
 
-## 🛠️ 1. Matriz de Análisis de Riesgos IT
+##   1. Matriz de Análisis de Riesgos IT
 Basado en los requerimientos de análisis de infraestructura, se presenta la siguiente matriz para prevenir interrupciones en la operación:
 
 | Riesgo Identificado | Impacto | Estrategia de Mitigación / Acción |
@@ -17,7 +17,7 @@ Basado en los requerimientos de análisis de infraestructura, se presenta la sig
 
 ---
 
-## 🔧 2. Protocolos de Soporte Técnico (Troubleshooting)
+##  2. Protocolos de Soporte Técnico (Troubleshooting)
 Guías rápidas para la gestión de solicitudes e incidencias comunes de TI:
 
 ### A. Diagnóstico de Conectividad
@@ -31,7 +31,7 @@ Guías rápidas para la gestión de solicitudes e incidencias comunes de TI:
 
 ---
 
-## 🚀 3. Flujo de Gestión de Incidencias (Help Desk)
+##  3. Flujo de Gestión de Incidencias (Help Desk)
 Para garantizar una solución eficiente al cliente interno, se sigue el ciclo de vida del ticket:
 
 1. **Identificación:** Registro detallado del problema reportado por el usuario.
@@ -43,5 +43,4 @@ Para garantizar una solución eficiente al cliente interno, se sigue el ciclo de
 ## ✒️ Autor
 * **Gabriel Felipe Salcedo Pedraza** - *Estudiante de Tecnología en Desarrollo de Software* *ETITC Instituto Tecnico Central* - [www.linkedin.com/in/gabriel-felipe-salcedo-pedraza-b10458414]
 
-## ✒️ Autor
-* **Tu Nombre** - *Estudiante de Tecnología en Desarrollo de Software* - [Enlace a tu LinkedIn]
+---
